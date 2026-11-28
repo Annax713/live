@@ -25,47 +25,39 @@ src="https://www.facebook.com/tr?id=2633622547059486&ev=PageView&noscript=1"
 
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:system-ui,sans-serif}
-body{background:#0a0a0a;min-height:100vh;display:flex;justify-content:center;align-items:flex-start;padding:20px;
+body{background:#0a0a0a;min-height:100vh;display:flex;justify-content:center;padding:20px;
 background-image:repeating-linear-gradient(115deg,transparent 0 18px,rgba(255,255,255,.015) 18px 19px)}
-.wrap{width:100%;max-width:430px;padding-top:40px}
-.main{position:relative}
-.box{border:3px solid #ffcc00;border-radius:28px;padding:85px 16px 85px;text-align:center;
+.wrap{width:100%;max-width:430px;padding-top:45px;text-align:center}
+.box{border:3px solid #ffcc00;border-radius:28px;padding:85px 16px 85px;
 background:radial-gradient(circle at center,rgba(255,204,0,.15),transparent 70%);
-box-shadow:0 0 35px rgba(255,204,0,.35), inset 0 0 30px rgba(255,204,0,.08)}
+box-shadow:0 0 35px rgba(255,204,0,.35)}
 .logo-row{display:flex;align-items:center;justify-content:center;gap:14px}
-.logo{width:88px;height:88px;min-width:88px;background:#111;border:3px solid #ffcc00;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:56px;font-weight:900;color:#ffcc00;box-shadow:0 0 25px rgba(255,204,0,.5)}
-.name{font-size:52px;font-weight:900;color:#fff;letter-spacing:1px;line-height:1.05;text-align:left;text-shadow:4px 4px 0 #ffcc00,0 0 25px rgba(255,204,0,.4)}
-.sub{color:#aaa;font-size:24px;margin-top:16px;display:flex;align-items:center;justify-content:center;gap:8px}
-.btn{position:absolute;left:50%;transform:translateX(-50%);width:88%;max-width:360px;background:linear-gradient(180deg,#ffe45e,#ffcc00,#ffb300);color:#000;text-decoration:none;font-size:34px;font-weight:900;padding:22px 10px;border-radius:100px;display:flex;align-items:center;justify-content:center;gap:12px;box-shadow:0 0 40px rgba(255,204,0,.8);border:2px solid #ffea8a;z-index:2}
-.btn.top{top:-40px}
-.btn.bottom{bottom:-40px}
-.btn:active{transform:translateX(-50%) scale(.97)}
-.footer{color:#666;font-size:11px;text-align:center;margin-top:70px;line-height:1.6}
-@media(max-width:400px){.name{font-size:42px}.logo{width:74px;height:74px;min-width:74px;font-size:46px}.btn{font-size:28px}}
+.logo{width:88px;height:88px;background:#111;border:3px solid #ffcc00;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:56px;font-weight:900;color:#ffcc00}
+.name{font-size:52px;font-weight:900;color:#fff;line-height:1.05;text-align:left;text-shadow:4px 4px 0 #ffcc00}
+.sub{color:#aaa;font-size:24px;margin-top:16px}
+.btn{display:block;width:88%;max-width:360px;margin:0 auto;background:linear-gradient(180deg,#ffe45e,#ffcc00,#ffb300);color:#000;text-decoration:none;font-size:34px;font-weight:900;padding:22px 10px;border-radius:100px;box-shadow:0 0 40px rgba(255,204,0,.8);border:2px solid #ffea8a;position:relative;z-index:2}
+.btn.top{margin-bottom:-40px}
+.btn.bottom{margin-top:-40px}
+.footer{color:#666;font-size:11px;margin-top:30px;line-height:1.6}
+@media(max-width:400px){.name{font-size:42px}.logo{width:74px;height:74px;font-size:46px}.btn{font-size:28px}}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <div class="main">
-    <a class="btn top" href="https://t.me/+80nsCt_EMHtlZWY1" id="joinBtn1">✈️ Join Channel</a>
-    <div class="box">
-      <div class="logo-row">
-        <div class="logo">L</div>
-        <div class="name">LIVE<br>TOSS</div>
-      </div>
-      <div class="sub">👥 87.9K subscribers</div>
+  <a class="btn top" href="https://t.me/+80nsCt_EMHtlZWY1" id="joinBtn1">✈️ Join Channel</a>
+  <div class="box">
+    <div class="logo-row">
+      <div class="logo">L</div>
+      <div class="name">LIVE<br>TOSS</div>
     </div>
-    <a class="btn bottom" href="https://t.me/+80nsCt_EMHtlZWY1" id="joinBtn2">✈️ Join Channel</a>
+    <div class="sub">👥 87.9K subscribers</div>
   </div>
+  <a class="btn bottom" href="https://t.me/+80nsCt_EMHtlZWY1" id="joinBtn2">✈️ Join Channel</a>
   <p class="footer">This is a Sports Fan Community for Entertainment Only.<br>Not affiliated with BCCI, IPL or any official board.<br>Ads by @Dr_ANNA0</p>
 </div>
 <script>
-document.getElementById('joinBtn1').addEventListener('click',function(){
-try{fbq('track','Lead');fbq('track','CompleteRegistration');}catch(e){}
-});
-document.getElementById('joinBtn2').addEventListener('click',function(){
-try{fbq('track','Lead');fbq('track','CompleteRegistration');}catch(e){}
-});
+document.getElementById('joinBtn1').addEventListener('click',function(){try{fbq('track','Lead');fbq('track','CompleteRegistration');}catch(e){}});
+document.getElementById('joinBtn2').addEventListener('click',function(){try{fbq('track','Lead');fbq('track','CompleteRegistration');}catch(e){}});
 </script>
 </body>
 </html>
